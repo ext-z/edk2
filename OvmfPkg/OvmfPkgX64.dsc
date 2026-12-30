@@ -785,6 +785,7 @@
 #
 ################################################################################
 [Components]
+  AppendixPkg/bootloader/AppendixBoot.inf
   OvmfPkg/ResetVector/ResetVector.inf
 
   #
